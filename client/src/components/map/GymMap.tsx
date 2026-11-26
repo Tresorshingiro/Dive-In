@@ -2,7 +2,7 @@ import L from 'leaflet';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Circle, MapContainer, Marker, Popup, TileLayer, useMap } from 'react-leaflet';
 import { Link } from 'react-router';
-import { KIGALI_CENTER, type GymSummary } from '@dive/shared';
+import { KIGALI_CENTER, type GymSummary } from '../../shared';
 import { distanceKm } from '../../hooks/usePublicData';
 import { Icon } from '../ui/Icon';
 

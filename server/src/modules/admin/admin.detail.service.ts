@@ -6,7 +6,7 @@ import {
   type AdminPaymentDetail,
   type AdminTrainerDetail,
   type AdminUserDetail,
-} from '@dive/shared';
+} from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { notFound } from '../../lib/errors';
 import { DAY_MS } from '../../lib/time';

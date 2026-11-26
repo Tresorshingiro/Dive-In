@@ -11,7 +11,7 @@ import {
   reorderSchema,
   staffCreateSchema,
   subscriptionCheckoutSchema,
-} from '@dive/shared';
+} from '../../shared';
 import * as subscription from './subscription.service';
 import * as details from '../portal/details.service';
 import { badRequest } from '../../lib/errors';

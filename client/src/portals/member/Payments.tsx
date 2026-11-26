@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import type { NotificationView, PaymentView } from '@dive/shared';
+import type { NotificationView, PaymentView } from '../../shared';
 import { api } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

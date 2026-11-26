@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatMembershipNumber, registerSchema } from '@dive/shared';
+import { formatMembershipNumber, registerSchema } from '../src/shared';
 import { base32Encode, currentStep, decryptSecret, encryptSecret, totpCode, verifyTotp } from '../src/lib/totp';
 import { entryDecision, parseMembershipNumber } from '../src/modules/gym/reception.service';
 import { kigaliDate } from '../src/modules/coaching/slots';

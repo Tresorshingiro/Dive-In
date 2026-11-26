@@ -1,4 +1,4 @@
-import { CONFIG_KEYS, type GymSubscriptionView } from '@dive/shared';
+import { CONFIG_KEYS, type GymSubscriptionView } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { badRequest } from '../../lib/errors';
 import { getConfig } from '../../lib/platformConfig';

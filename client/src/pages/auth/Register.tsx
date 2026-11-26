@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { useState, type FormEvent } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { afterAuthPath } from '../../lib/redirect';
-import { NEIGHBOURHOODS, SELF_REGISTER_ROLES, fieldErrors, registerSchema, type SelfRegisterRole } from '@dive/shared';
+import { NEIGHBOURHOODS, SELF_REGISTER_ROLES, fieldErrors, registerSchema, type SelfRegisterRole } from '../../shared';
 import { useAuth } from '../../context/AuthContext';
 import { ApiError } from '../../api/client';
 import { EASE_DIVE } from '../../components/motion/Reveal';

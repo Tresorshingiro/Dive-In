@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { NEIGHBOURHOODS, type GymSummary } from '@dive/shared';
+import { NEIGHBOURHOODS, type GymSummary } from '../../shared';
 import { useFetch } from '../../hooks/useFetch';
 import { locate, locationAlreadyAllowed } from '../../hooks/usePublicData';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

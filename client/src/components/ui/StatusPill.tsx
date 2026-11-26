@@ -1,4 +1,4 @@
-import type { MembershipStatus } from '@dive/shared';
+import type { MembershipStatus } from '../../shared';
 
 const STYLES: Record<MembershipStatus, { bg: string; fg: string; label: string }> = {
   ACTIVE: { bg: 'rgba(76,201,122,.14)', fg: '#6FDB97', label: 'ACTIVE' },

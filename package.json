@@ -1,38 +1,13 @@
 {
   "name": "dive-in",
   "private": true,
-  "version": "0.1.0",
-  "description": "DIVE Fitness Hub — find gyms, coaches and memberships in Kigali",
-  "workspaces": [
-    "shared",
-    "server",
-    "client"
-  ],
+  "description": "Shortcuts only. The two apps live in client/ and server/, each with its own package.json; this file installs nothing.",
   "scripts": {
-    "dev": "concurrently -n server,client -c yellow,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
-    "build": "npm run build -w server && npm run build -w client",
-    "typecheck": "npm run typecheck -w shared && npm run typecheck -w server && npm run typecheck -w client",
-    "test": "npm test -w server",
-    "db:migrate": "npm run db:migrate -w server",
-    "db:seed": "npm run db:seed -w server",
-    "db:photos": "npm run db:photos -w server",
-    "db:reset": "npm run db:reset -w server",
-    "db:studio": "npm run db:studio -w server",
-    "images": "npm run images -w client"
-  },
-  "devDependencies": {
-    "concurrently": "^9.1.2"
-  },
-  "engines": {
-    "node": ">=20"
-  },
-  "allowScripts": {
-    "sharp@0.34.5": true,
-    "prisma@6.19.3": true,
-    "@prisma/client@6.19.3": true,
-    "@prisma/engines@6.19.3": true,
-    "esbuild@0.27.7": true,
-    "esbuild@0.28.2": true,
-    "esbuild@0.25.12": true
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "typecheck": "npm run typecheck --prefix server && npm run typecheck --prefix client",
+    "test": "npm test --prefix server",
+    "build": "npm run build --prefix server && npm run build --prefix client"
   }
 }

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import type { GymSummary, PublicConfig, TrainerSummary } from '@dive/shared';
+import type { GymSummary, PublicConfig, TrainerSummary } from '../shared';
 import { api } from '../api/client';
 import { FALLBACK_CONFIG, FALLBACK_GYMS, FALLBACK_TRAINERS } from '../lib/fallbackData';
 

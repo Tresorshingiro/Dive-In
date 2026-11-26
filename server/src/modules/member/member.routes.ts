@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { idempotencyKeySchema, membershipCheckoutSchema, membershipRequestSchema, type NotificationView } from '@dive/shared';
+import { idempotencyKeySchema, membershipCheckoutSchema, membershipRequestSchema, type NotificationView } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { badRequest } from '../../lib/errors';
 import { requireAuth, requireRole } from '../../middleware/auth';

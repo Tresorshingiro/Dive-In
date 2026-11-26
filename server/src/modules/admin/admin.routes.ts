@@ -1,6 +1,6 @@
 import { Router, type Request } from 'express';
 import { z } from 'zod';
-import { adminCreateSchema, auditQuerySchema, paymentListQuerySchema, platformConfigSchema, statusNoteSchema, userListQuerySchema } from '@dive/shared';
+import { adminCreateSchema, auditQuerySchema, paymentListQuerySchema, platformConfigSchema, statusNoteSchema, userListQuerySchema } from '../../shared';
 import { requireAuth, requireRole } from '../../middleware/auth';
 import { validateBody, validateQuery } from '../../middleware/validate';
 import { refundPayment } from '../payments/payments.service';

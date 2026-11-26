@@ -6,7 +6,7 @@
 import 'dotenv/config';
 import bcrypt from 'bcryptjs';
 import { PrismaClient, type Role } from '@prisma/client';
-import { CONFIG_KEYS } from '@dive/shared';
+import { CONFIG_KEYS } from '../src/shared';
 import { CONFIG_DEFAULTS } from '../src/lib/configDefaults';
 
 const prisma = new PrismaClient();

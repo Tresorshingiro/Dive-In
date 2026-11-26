@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useState } from 'react';
 import { Link } from 'react-router';
-import type { PublicConfig } from '@dive/shared';
+import type { PublicConfig } from '../../shared';
 import { Reveal, EASE_DIVE } from '../motion/Reveal';
 import { Icon } from '../ui/Icon';
 import { Photo } from '../ui/Photo';

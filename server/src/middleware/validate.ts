@@ -1,6 +1,6 @@
 import type { NextFunction, Request, Response } from 'express';
 import type { ZodTypeAny, z } from 'zod';
-import { fieldErrors } from '@dive/shared';
+import { fieldErrors } from '../shared';
 import { badRequest } from '../lib/errors';
 
 /** Validates req.body and replaces it with the parsed value. */

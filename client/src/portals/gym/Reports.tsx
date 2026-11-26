@@ -1,4 +1,4 @@
-import type { ActivityRow, GymPaymentRow, GymReport } from '@dive/shared';
+import type { ActivityRow, GymPaymentRow, GymReport } from '../../shared';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { BarChart, CHART } from '../../components/charts/BarChart';

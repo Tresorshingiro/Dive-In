@@ -1,5 +1,5 @@
 import { Prisma } from '@prisma/client';
-import { formatMembershipNumber, type ActivityRow, type GymPaymentRow, type GymReport } from '@dive/shared';
+import { formatMembershipNumber, type ActivityRow, type GymPaymentRow, type GymReport } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { DAY_MS, kigaliDayStart, kigaliMonthStart } from '../../lib/time';
 

@@ -2,7 +2,16 @@
 
 Find gyms and coaches in Kigali, buy a membership, book a trainer, and show a digital membership card at reception — one platform with five role areas.
 
-**Stack:** React + Vite + Tailwind + framer-motion + react-leaflet (`client/`) · Express + Prisma + PostgreSQL (`server/`) · shared zod schemas (`shared/`) · Stripe (test mode) behind a provider interface · Vitest + Supertest.
+**Two independent apps:**
+
+| Folder | What | Stack | Deployed to |
+|---|---|---|---|
+| `client/` | the website | React + Vite + Tailwind + framer-motion + react-leaflet | Vercel |
+| `server/` | the API | Express + Prisma + PostgreSQL · Stripe (test mode) behind a provider interface · Vitest + Supertest | Render |
+
+Each has its own `package.json`, lockfile and `node_modules`. Install, run and deploy them separately.
+
+The validation rules, types and constants both apps need live in **`client/src/shared/`** and **`server/src/shared/`**. These are two copies of the same files. **If you change one, make the same change in the other.** The server copy is the one that's enforced; the client copy only gives instant form feedback.
 
 Scope documents are in `docs/` (deck, presentation guide, landing-page mockup).
 
@@ -13,11 +22,18 @@ Scope documents are in `docs/` (deck, presentation guide, landing-page mockup).
 Requirements: **Node 20+**, **PostgreSQL 14+** running locally.
 
 ```bash
-npm install                          # all three workspaces
-cp server/.env.example server/.env   # then edit it (below)
-npm run db:migrate                   # creates the dive_fitness database if needed + applies migrations
-npm run db:seed                      # ⚠ wipes the database and loads demo data
-npm run dev                          # API http://localhost:4000 · web http://localhost:5173
+# API, terminal 1
+cd server
+npm install
+cp .env.example .env        # then edit it (below)
+npm run db:migrate          # creates the dive_fitness database if needed + applies migrations
+npm run db:seed             # ⚠ wipes the database and loads demo data
+npm run dev                 # http://localhost:4000
+
+# website, terminal 2
+cd client
+npm install
+npm run dev                 # http://localhost:5173 (proxies /api to :4000)
 ```
 
 In `server/.env`:
@@ -98,10 +114,11 @@ Auth: short-lived JWT access cookie + rotating refresh cookie (httpOnly, SameSit
 ## 5. Tests
 
 ```bash
-npm test          # runs server/tests against TEST_DATABASE_URL (wiped + reseeded per file)
+cd server
+npm test          # runs tests/ against TEST_DATABASE_URL (wiped + reseeded per file)
 ```
 
-73 tests:
+78 tests:
 
 - **payments.test.ts** — PENDING until verified · forged/unsigned webhooks rejected · signed webhook body not trusted (provider re-checked) · amount mismatch never PAID · declines · other members can't touch my payment · refunds · desk payments · renewals
 - **duplicates.test.ts** — Idempotency-Key required · 5 parallel retries → 1 payment · key reuse refused · old checkout cancelled · DB-level one-live-membership · webhook delivered twice processed once · no double extension · desk payment idempotency · 3-way booking race → 1 winner · held slots · DB-level one-booking-per-slot · double-tap check-in
@@ -114,14 +131,27 @@ Tests always use the mock payment provider (never Stripe) and refuse to run agai
 
 ## 6. Scripts
 
-| Command | |
+Run these inside the app's folder:
+
+| In `server/` | |
 |---|---|
-| `npm run dev` | API + web with reload |
+| `npm run dev` | API with reload |
 | `npm test` | test suite |
-| `npm run typecheck` | TypeScript, all workspaces |
-| `npm run build` | production builds (`server/dist`, `client/dist`) |
-| `npm run db:migrate` / `db:seed` / `db:reset` / `db:studio` | Prisma |
-| `npm run images` | regenerate `client/public/images/*.webp` from `client/assets-src/photos` |
+| `npm run typecheck` / `npm run build` | TypeScript check / production build to `dist/` |
+| `npm run db:migrate` / `db:seed` / `db:reset` / `db:studio` / `db:deploy` | Prisma |
+
+| In `client/` | |
+|---|---|
+| `npm run dev` | website with reload |
+| `npm run typecheck` / `npm run build` | TypeScript check / production build to `dist/` |
+| `npm run images` | regenerate `public/images/*.webp` from `assets-src/photos` |
+
+The root `package.json` only holds shortcuts (`npm run typecheck`, `npm test`, `npm run build`, `npm run install:all`) that call into the two folders. It has no dependencies of its own.
+
+### Deploying
+
+- **Render (API):** `render.yaml` sets `rootDir: server`, so Render only installs and builds that folder. `DATABASE_URL` must be the **Session pooler** connection string copied from Supabase → Connect.
+- **Vercel (website):** `vercel.json` installs and builds `client/` and forwards `/api` and `/uploads` to the Render service.
 
 ## 7. Going live — still to do
 

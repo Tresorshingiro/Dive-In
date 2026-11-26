@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
-import type { GymMemberRow, GymPackageRow } from '@dive/shared';
+import type { GymMemberRow, GymPackageRow } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

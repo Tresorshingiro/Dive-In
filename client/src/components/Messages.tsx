@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useSearchParams } from 'react-router';
-import type { ConversationView, MessageView } from '@dive/shared';
+import type { ConversationView, MessageView } from '../shared';
 import { api, ApiError } from '../api/client';
 import { useFetch } from '../hooks/useFetch';
 import { timeAgo } from '../lib/format';

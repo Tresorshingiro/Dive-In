@@ -1,4 +1,4 @@
-import { CONFIG_KEYS, type CoachPassConfig, type CommissionConfig, type GymPlansConfig } from '@dive/shared';
+import { CONFIG_KEYS, type CoachPassConfig, type CommissionConfig, type GymPlansConfig } from '../shared';
 
 /** Defaults used when a key is missing (also what the seed writes). Prices are proposals, not final. */
 export const CONFIG_DEFAULTS = {

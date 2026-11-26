@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router';
-import { ROLE_HOME } from '@dive/shared';
+import { ROLE_HOME } from '../../shared';
 import { useAuth } from '../../context/AuthContext';
 import { Logo } from '../ui/Logo';
 import { Icon } from '../ui/Icon';

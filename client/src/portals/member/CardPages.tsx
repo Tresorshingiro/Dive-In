@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
-import type { CheckoutStarted, MyMembership } from '@dive/shared';
+import type { CheckoutStarted, MyMembership } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

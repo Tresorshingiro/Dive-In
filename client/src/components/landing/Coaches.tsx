@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import type { PublicConfig, TrainerSummary } from '@dive/shared';
+import type { PublicConfig, TrainerSummary } from '../../shared';
 import { Reveal } from '../motion/Reveal';
 import { Icon } from '../ui/Icon';
 import { Photo } from '../ui/Photo';

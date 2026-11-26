@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
-import type { AuthUser, LoginInput, RegisterInput } from '@dive/shared';
+import type { AuthUser, LoginInput, RegisterInput } from '../shared';
 import { api } from '../api/client';
 
 interface AuthState {

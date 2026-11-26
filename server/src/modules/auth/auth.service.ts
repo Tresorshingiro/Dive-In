@@ -4,7 +4,7 @@ import jwt from 'jsonwebtoken';
 import QRCode from 'qrcode';
 import { decryptSecret, encryptSecret, newTotpSecret, otpauthUrl, verifyTotp } from '../../lib/totp';
 import type { Prisma, Role } from '@prisma/client';
-import type { AuthUser, LoginInput, RegisterInput } from '@dive/shared';
+import type { AuthUser, LoginInput, RegisterInput } from '../../shared';
 import { env } from '../../config/env';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';

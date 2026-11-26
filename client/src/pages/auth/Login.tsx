@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
-import { fieldErrors, loginSchema } from '@dive/shared';
+import { fieldErrors, loginSchema } from '../../shared';
 import { afterAuthPath } from '../../lib/redirect';
 import { useAuth } from '../../context/AuthContext';
 import { ApiError } from '../../api/client';

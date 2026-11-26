@@ -1,4 +1,4 @@
-import type { GymSummary, PublicConfig, TrainerSummary } from '@dive/shared';
+import type { GymSummary, PublicConfig, TrainerSummary } from '../shared';
 
 /** Shown only if the API can't be reached, so the public site never renders empty. Mirrors the seed. */
 export const FALLBACK_GYMS: GymSummary[] = [

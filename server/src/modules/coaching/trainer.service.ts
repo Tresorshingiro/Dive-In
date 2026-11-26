@@ -3,7 +3,7 @@ import { mkdir, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
 import type { z } from 'zod';
-import type { availabilitySchema, trainerProfileSchema, TrainerOverview, TrainerSelf } from '@dive/shared';
+import type { availabilitySchema, trainerProfileSchema, TrainerOverview, TrainerSelf } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';
 import { notify } from '../../lib/notify';

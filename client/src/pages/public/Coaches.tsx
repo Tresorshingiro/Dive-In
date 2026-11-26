@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router';
-import type { BookingStarted, CoachPassStatus, CoachProfile, PublicConfig, TrainerSummary } from '@dive/shared';
+import type { BookingStarted, CoachPassStatus, CoachProfile, PublicConfig, TrainerSummary } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useAuth } from '../../context/AuthContext';
 import { useFetch } from '../../hooks/useFetch';

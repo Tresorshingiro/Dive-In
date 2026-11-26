@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion';
-import type { MembershipStatus } from '@dive/shared';
+import type { MembershipStatus } from '../shared';
 import { StatusPill } from './ui/StatusPill';
 
 export interface CardData {

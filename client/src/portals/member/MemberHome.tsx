@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import type { MyMembership, NotificationView } from '@dive/shared';
+import type { MyMembership, NotificationView } from '../../shared';
 import { useAuth } from '../../context/AuthContext';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

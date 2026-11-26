@@ -1,4 +1,4 @@
-import type { MyMembership } from '@dive/shared';
+import type { MyMembership } from '../../shared';
 import { CardFront, CardReceptionView, type CardData } from '../../components/MembershipCard';
 import { shortDate } from '../../lib/format';
 import { useAuth } from '../../context/AuthContext';

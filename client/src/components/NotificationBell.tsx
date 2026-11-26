@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router';
-import type { NotificationView } from '@dive/shared';
+import type { NotificationView } from '../shared';
 import { api } from '../api/client';
 import { useFetch } from '../hooks/useFetch';
 import { timeAgo } from '../lib/format';

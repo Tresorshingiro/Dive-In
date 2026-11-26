@@ -2,7 +2,7 @@ import crypto from 'node:crypto';
 import { mkdir, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import sharp from 'sharp';
-import type { GymPhotoRow } from '@dive/shared';
+import type { GymPhotoRow } from '../../shared';
 import { env } from '../../config/env';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';

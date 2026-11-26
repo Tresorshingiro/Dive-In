@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import type { NotificationView } from '@dive/shared';
+import type { NotificationView } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { requireAuth } from '../../middleware/auth';
 import { getMyPayment } from '../payments/payments.service';

@@ -9,7 +9,7 @@ import {
   messageSchema,
   startConversationSchema,
   trainerProfileSchema,
-} from '@dive/shared';
+} from '../../shared';
 import { badRequest } from '../../lib/errors';
 import { optionalAuth, requireAuth, requireRole } from '../../middleware/auth';
 import { validateBody, validateQuery } from '../../middleware/validate';

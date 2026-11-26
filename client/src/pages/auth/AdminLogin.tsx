@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router';
-import type { AuthUser } from '@dive/shared';
+import type { AuthUser } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useAuth } from '../../context/AuthContext';
 import { Icon } from '../../components/ui/Icon';

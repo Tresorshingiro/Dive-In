@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Navigate, useLocation } from 'react-router';
-import { ROLE_HOME, type Role } from '@dive/shared';
+import { ROLE_HOME, type Role } from '../shared';
 import { useAuth } from '../context/AuthContext';
 
 /** Client-side guard for UX only — the API enforces every permission itself. */

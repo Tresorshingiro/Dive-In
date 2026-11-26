@@ -7,6 +7,4 @@ export default defineConfig({
   platform: 'node',
   clean: true,
   sourcemap: true,
-  // bundle the workspace package (it ships TypeScript source)
-  noExternal: ['@dive/shared'],
 });

@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Navigate, useNavigate } from 'react-router';
-import { ROLE_HOME, changePasswordSchema, fieldErrors } from '@dive/shared';
+import { ROLE_HOME, changePasswordSchema, fieldErrors } from '../../shared';
 import { useAuth } from '../../context/AuthContext';
 import { ApiError } from '../../api/client';
 import { Icon } from '../../components/ui/Icon';

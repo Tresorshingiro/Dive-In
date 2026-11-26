@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { Link } from 'react-router';
-import { fieldErrors, staffCreateSchema, type LinkedTrainerRow, type StaffRow } from '@dive/shared';
+import { fieldErrors, staffCreateSchema, type LinkedTrainerRow, type StaffRow } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

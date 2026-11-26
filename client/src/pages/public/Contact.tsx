@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useState, type FormEvent } from 'react';
-import { CONTACT_ROLES, NEIGHBOURHOODS, contactSchema, fieldErrors, type ContactRole } from '@dive/shared';
+import { CONTACT_ROLES, NEIGHBOURHOODS, contactSchema, fieldErrors, type ContactRole } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { WordStagger, WORD_STAGGER } from '../../components/motion/WordStagger';
 import { Reveal, EASE_DIVE } from '../../components/motion/Reveal';

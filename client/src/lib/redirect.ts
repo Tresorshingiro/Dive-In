@@ -1,4 +1,4 @@
-import { ROLE_HOME, type Role } from '@dive/shared';
+import { ROLE_HOME, type Role } from '../shared';
 
 /**
  * Where to go after login/register. A `from` path is honoured only if it's a same-site path

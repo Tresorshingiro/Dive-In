@@ -10,8 +10,14 @@
     "typecheck": "tsc -p tsconfig.json",
     "images": "node scripts/optimize-images.mjs"
   },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "sharp@0.34.5": true,
+    "esbuild@0.25.12": true
+  },
   "dependencies": {
-    "@dive/shared": "*",
     "framer-motion": "^12.15.0",
     "leaflet": "^1.9.4",
     "react": "^19.1.0",

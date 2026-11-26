@@ -6,10 +6,12 @@ services:
     runtime: node
     plan: free
     region: frankfurt
-    # Installs only the server + shared workspaces (dev deps are needed to build: prisma CLI, tsup, TypeScript).
-    buildCommand: npm ci --include=dev --workspace=server --workspace=shared --include-workspace-root && npm run build -w server
+    # The API is a standalone app in server/; Render only looks at that folder.
+    rootDir: server
+    # Dev deps are needed to build (prisma CLI, tsup, TypeScript).
+    buildCommand: npm ci --include=dev && npm run build
     # Applies any new database migrations, then starts the API.
-    startCommand: npm run db:deploy -w server && npm start -w server
+    startCommand: npm run db:deploy && npm start
     healthCheckPath: /api/health
     autoDeploy: true
     envVars:
@@ -22,9 +24,6 @@ services:
         sync: false
       # Your Vercel site, e.g. https://dive-in.vercel.app (no trailing slash)
       - key: CLIENT_URL
-        sync: false
-      # Optional extra site addresses, comma separated (e.g. https://dive.rw)
-      - key: EXTRA_ORIGINS
         sync: false
       # Requests arrive through Vercel's /api rewrite and then Render's load balancer.
       - key: TRUST_PROXY

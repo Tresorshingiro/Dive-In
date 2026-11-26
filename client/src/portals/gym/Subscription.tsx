@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router';
-import type { GymSubscriptionView, PaymentView } from '@dive/shared';
+import type { GymSubscriptionView, PaymentView } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

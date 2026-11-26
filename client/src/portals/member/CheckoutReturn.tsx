@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import type { PaymentView } from '@dive/shared';
+import type { PaymentView } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { Icon } from '../../components/ui/Icon';

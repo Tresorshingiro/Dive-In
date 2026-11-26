@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import type { Prisma } from '@prisma/client';
-import { gymListQuerySchema, trainerListQuerySchema, type GymListQuery, type GymSummary, type TrainerSummary } from '@dive/shared';
+import { gymListQuerySchema, trainerListQuerySchema, type GymListQuery, type GymSummary, type TrainerSummary } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { notFound } from '../../lib/errors';
 import { getPublicConfig } from '../../lib/platformConfig';

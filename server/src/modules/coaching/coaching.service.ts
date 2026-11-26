@@ -1,6 +1,6 @@
 import crypto from 'node:crypto';
 import { Prisma } from '@prisma/client';
-import { CONFIG_KEYS, formatRwf, type BookingStarted, type BookingView, type CoachPassStatus, type CoachProfile, type ConversationView, type MessageView } from '@dive/shared';
+import { CONFIG_KEYS, formatRwf, type BookingStarted, type BookingView, type CoachPassStatus, type CoachProfile, type ConversationView, type MessageView } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';
 import { notify } from '../../lib/notify';

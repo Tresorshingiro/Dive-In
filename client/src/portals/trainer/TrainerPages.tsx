@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link } from 'react-router';
-import { fieldErrors, trainerProfileSchema, type BookingView, type TrainerOverview, type TrainerSelf } from '@dive/shared';
+import { fieldErrors, trainerProfileSchema, type BookingView, type TrainerOverview, type TrainerSelf } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

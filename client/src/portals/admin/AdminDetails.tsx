@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router';
-import type { AdminGymDetail, AdminPaymentDetail, AdminTrainerDetail, AdminUserDetail } from '@dive/shared';
+import type { AdminGymDetail, AdminPaymentDetail, AdminTrainerDetail, AdminUserDetail } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

@@ -1,7 +1,7 @@
 import L from 'leaflet';
 import { useEffect, useState, type FormEvent } from 'react';
 import { MapContainer, Marker, TileLayer, useMapEvents } from 'react-leaflet';
-import { DAY_KEYS, NEIGHBOURHOODS, fieldErrors, gymProfileSchema } from '@dive/shared';
+import { DAY_KEYS, NEIGHBOURHOODS, fieldErrors, gymProfileSchema } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';

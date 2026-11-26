@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
-import type { GymStaffDetail, GymTrainerDetail, Receipt, SessionDetail } from '@dive/shared';
+import type { GymStaffDetail, GymTrainerDetail, Receipt, SessionDetail } from '../shared';
 import { api, ApiError } from '../api/client';
 import { useAuth } from '../context/AuthContext';
 import { useFetch } from '../hooks/useFetch';

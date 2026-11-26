@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
-import type { CheckoutStarted, GymProfile, MyMembership, PackageView } from '@dive/shared';
+import type { CheckoutStarted, GymProfile, MyMembership, PackageView } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useAuth } from '../../context/AuthContext';
 import { durationLabel, newIdempotencyKey, rwf } from '../../lib/format';

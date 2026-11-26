@@ -1,4 +1,4 @@
-import { CONFIG_KEYS, type PublicConfig } from '@dive/shared';
+import { CONFIG_KEYS, type PublicConfig } from '../shared';
 import { prisma } from './prisma';
 import { CONFIG_DEFAULTS } from './configDefaults';
 

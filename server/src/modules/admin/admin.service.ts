@@ -9,9 +9,9 @@ import {
   type AdminTrainerRow,
   type AdminUserRow,
   type AuditRow,
-} from '@dive/shared';
+} from '../../shared';
 import type { z } from 'zod';
-import type { platformConfigSchema } from '@dive/shared';
+import type { platformConfigSchema } from '../../shared';
 import { env } from '../../config/env';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';

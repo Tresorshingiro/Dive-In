@@ -10,9 +10,9 @@ import {
   type GymPackageRow,
   type LinkedTrainerRow,
   type StaffRow,
-} from '@dive/shared';
+} from '../../shared';
 import type { z } from 'zod';
-import type { gymProfileSchema, packageSchema, staffCreateSchema } from '@dive/shared';
+import type { gymProfileSchema, packageSchema, staffCreateSchema } from '../../shared';
 import { env } from '../../config/env';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';

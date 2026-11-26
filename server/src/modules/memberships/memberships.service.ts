@@ -1,5 +1,5 @@
 import { Prisma, type Membership } from '@prisma/client';
-import { CONFIG_KEYS, formatMembershipNumber, formatRwf, type CheckoutStarted, type MembershipStatus, type MyMembership } from '@dive/shared';
+import { CONFIG_KEYS, formatMembershipNumber, formatRwf, type CheckoutStarted, type MembershipStatus, type MyMembership } from '../../shared';
 import { env } from '../../config/env';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';

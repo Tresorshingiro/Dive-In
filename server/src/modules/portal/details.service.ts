@@ -1,4 +1,4 @@
-import { formatMembershipNumber, type GymStaffDetail, type GymTrainerDetail, type Receipt, type SessionDetail } from '@dive/shared';
+import { formatMembershipNumber, type GymStaffDetail, type GymTrainerDetail, type Receipt, type SessionDetail } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { notFound } from '../../lib/errors';
 import { DAY_MS, kigaliDayStart } from '../../lib/time';

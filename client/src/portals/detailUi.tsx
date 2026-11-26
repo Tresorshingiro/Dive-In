@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
-import type { ActivityItem } from '@dive/shared';
+import type { ActivityItem } from '../shared';
 import { Icon } from '../components/ui/Icon';
 import { dateTime, timeAgo } from '../lib/format';
 

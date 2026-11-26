@@ -1,6 +1,6 @@
 import { Router, type Request } from 'express';
 import rateLimit from 'express-rate-limit';
-import { changePasswordSchema, loginSchema, registerSchema, totpCodeSchema } from '@dive/shared';
+import { changePasswordSchema, loginSchema, registerSchema, totpCodeSchema } from '../../shared';
 import { env, isProd } from '../../config/env';
 import { validateBody } from '../../middleware/validate';
 import { optionalAuth, requireAuth } from '../../middleware/auth';

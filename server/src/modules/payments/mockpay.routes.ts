@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import { formatRwf } from '@dive/shared';
+import { formatRwf } from '../../shared';
 import { env } from '../../config/env';
 import { prisma } from '../../lib/prisma';
 import { notFound } from '../../lib/errors';

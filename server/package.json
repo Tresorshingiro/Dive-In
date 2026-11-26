@@ -21,8 +21,19 @@
   "prisma": {
     "seed": "tsx prisma/seed.ts"
   },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "sharp@0.34.5": true,
+    "prisma@6.19.3": true,
+    "@prisma/client@6.19.3": true,
+    "@prisma/engines@6.19.3": true,
+    "esbuild@0.27.7": true,
+    "esbuild@0.28.2": true,
+    "esbuild@0.25.12": true
+  },
   "dependencies": {
-    "@dive/shared": "*",
     "@prisma/client": "^6.10.0",
     "bcryptjs": "^3.0.2",
     "cookie-parser": "^1.4.7",

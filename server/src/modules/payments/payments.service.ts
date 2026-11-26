@@ -1,5 +1,5 @@
 import { Prisma, type Payment } from '@prisma/client';
-import { formatMembershipNumber, formatRwf, type PaymentView } from '@dive/shared';
+import { formatMembershipNumber, formatRwf, type PaymentView } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';
 import { notify } from '../../lib/notify';

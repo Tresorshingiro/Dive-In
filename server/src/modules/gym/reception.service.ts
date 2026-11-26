@@ -1,5 +1,5 @@
 import type { Prisma } from '@prisma/client';
-import { formatMembershipNumber, type CheckInOutcome, type CheckInView, type ReceptionResult } from '@dive/shared';
+import { formatMembershipNumber, type CheckInOutcome, type CheckInView, type ReceptionResult } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { audit } from '../../lib/audit';
 import { notFound } from '../../lib/errors';

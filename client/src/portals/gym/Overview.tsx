@@ -1,5 +1,5 @@
 import { Link } from 'react-router';
-import type { GymOverview } from '@dive/shared';
+import type { GymOverview } from '../../shared';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { Reveal } from '../../components/motion/Reveal';

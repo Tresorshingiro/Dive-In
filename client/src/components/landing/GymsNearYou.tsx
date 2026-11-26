@@ -1,7 +1,7 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { useMemo } from 'react';
 import { Link } from 'react-router';
-import { NEIGHBOURHOODS, type GymSummary } from '@dive/shared';
+import { NEIGHBOURHOODS, type GymSummary } from '../../shared';
 import { distanceKm } from '../../hooks/usePublicData';
 import { Reveal, EASE_DIVE } from '../motion/Reveal';
 import { Icon } from '../ui/Icon';

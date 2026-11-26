@@ -1,6 +1,6 @@
 import { lazy, Suspense, type ReactNode } from 'react';
 import { Route, Routes } from 'react-router';
-import type { Role } from '@dive/shared';
+import type { Role } from './shared';
 import { PublicLayout, ScrollManager } from './components/layout/PublicLayout';
 import { ProtectedRoute } from './routes/ProtectedRoute';
 import Landing from './pages/public/Landing';

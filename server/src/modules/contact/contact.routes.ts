@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import rateLimit from 'express-rate-limit';
-import { contactSchema, type ContactInput } from '@dive/shared';
+import { contactSchema, type ContactInput } from '../../shared';
 import { prisma } from '../../lib/prisma';
 import { validateBody } from '../../middleware/validate';
 

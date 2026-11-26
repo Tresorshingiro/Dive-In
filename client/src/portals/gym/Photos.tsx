@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import type { GymPhotoRow } from '@dive/shared';
+import type { GymPhotoRow } from '../../shared';
 import { api, ApiError } from '../../api/client';
 import { useFetch } from '../../hooks/useFetch';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
